@@ -41,18 +41,29 @@ export const LEADERS = [
   { name: 'Albertus Maria', role: 'CIA' },
 ]
 
-export const MANAGERS = [
-  { name: 'Dian F', role: 'Warehouse' },
-  { name: 'Erniati', role: 'Supply chain' },
-  { name: 'Arik Cahya', role: 'IT support' },
-  { name: 'Thia A', role: 'Finance & tax' },
-  { name: 'Kevin', role: 'E-commerce' },
-  { name: 'Arleni', role: 'HCM' },
-  { name: 'Hendra S', role: 'RGM brand' },
-  { name: 'Robby A', role: 'RGM brand' },
-  { name: 'Andi W', role: 'RGM brand' },
-  { name: 'Toyo', role: 'RGM brand' },
-  { name: 'Rio M', role: 'RGM brand' },
+// Manajer dikelompokkan mengikuti garis lapor di bagan organisasi PPT.
+export const TEAM_GROUPS = [
+  {
+    title: 'Operasional',
+    people: [
+      { name: 'Dian F', role: 'Warehouse' },
+      { name: 'Erniati', role: 'Supply chain' },
+      { name: 'Arik Cahya', role: 'IT support' },
+    ],
+  },
+  {
+    title: 'Penjualan',
+    people: [
+      { name: 'Hendra S', role: 'RGM brand' },
+      { name: 'Robby A', role: 'RGM brand' },
+      { name: 'Andi W', role: 'RGM brand' },
+      { name: 'Toyo', role: 'RGM brand' },
+      { name: 'Rio M', role: 'RGM brand' },
+      { name: 'Kevin', role: 'E-commerce' },
+    ],
+  },
+  { title: 'Keuangan', people: [{ name: 'Thia A', role: 'Finance & tax' }] },
+  { title: 'SDM', people: [{ name: 'Arleni', role: 'HCM' }] },
 ]
 
 export const REGIONS = ['Jawa', 'Sumatra', 'Sulawesi']

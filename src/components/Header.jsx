@@ -7,13 +7,12 @@ export function Wordmark({ light = false }) {
   return (
     <a href="#top" className="flex items-center gap-3 rounded-lg">
       <img src={logo} alt="" width="36" height="36" className="size-9" />
-      <span className="flex flex-col leading-none">
-        <span className={`text-lg font-semibold tracking-[-0.01em] transition-colors duration-200 ${light ? 'text-white' : 'text-ink'}`}>
-          MSI
-        </span>
-        <span className={`mt-1 hidden text-xs transition-colors duration-200 sm:block ${light ? 'text-white/60' : 'text-ink-3'}`}>
-          Media Selular Indonesia
-        </span>
+      <span
+        className={`text-base leading-none font-semibold tracking-[-0.01em] whitespace-nowrap transition-colors duration-200 sm:text-lg ${
+          light ? 'text-white' : 'text-ink'
+        }`}
+      >
+        Media Selular Indonesia
       </span>
     </a>
   )
