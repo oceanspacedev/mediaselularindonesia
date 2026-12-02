@@ -11,7 +11,7 @@ export default function Brands() {
       </div>
 
       <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8 lg:py-20">
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           {BRANDS.map((b) => (
             <li key={b.name} className="grid h-28 place-items-center rounded-2xl border border-ink/8 bg-white p-5">
               <img src={b.src} alt={b.name} className="max-h-12 w-auto max-w-full object-contain" />

@@ -5,7 +5,6 @@ import motopad from './assets/brands/motopad.png'
 import realme from './assets/brands/realme.png'
 import motorola from './assets/brands/motorola.png'
 import villaon from './assets/brands/villaon.jpg'
-import samsung from './assets/brands/samsung.png'
 
 export const NAV = [
   ['Tentang', '#tentang'],
@@ -84,5 +83,4 @@ export const BRANDS = [
   { name: 'realme', src: realme },
   { name: 'motorola', src: motorola },
   { name: 'VILLAON', src: villaon },
-  { name: 'Samsung', src: samsung },
 ]
