@@ -10,7 +10,6 @@ import samsung from './assets/brands/samsung.png'
 export const NAV = [
   ['Tentang', '#tentang'],
   ['Visi & misi', '#visi-misi'],
-  ['Tim', '#tim'],
   ['Depo', '#depo'],
   ['Brand', '#brand'],
   ['Dealer', '#dealer'],
@@ -32,38 +31,6 @@ export const MISSION = [
   { title: 'Jangka panjang', text: 'Hubungan erat dengan pelanggan, tempat kerja yang aman' },
   { title: 'Tumbuh bertahap', text: 'Area distribusi dan kemampuan tim terus diperluas' },
   { title: 'Tuntas', text: 'Setiap komitmen selesai tepat waktu' },
-]
-
-export const LEADERS = [
-  { name: 'Yuke Santoso', role: 'CEO · COO · CFO · CHR' },
-  { name: 'Jejen Mutakhir', role: 'Head of Sales' },
-  { name: 'Agus Supangat', role: 'CCO' },
-  { name: 'Albertus Maria', role: 'CIA' },
-]
-
-// Manajer dikelompokkan mengikuti garis lapor di bagan organisasi PPT.
-export const TEAM_GROUPS = [
-  {
-    title: 'Operasional',
-    people: [
-      { name: 'Dian F', role: 'Warehouse' },
-      { name: 'Erniati', role: 'Supply chain' },
-      { name: 'Arik Cahya', role: 'IT support' },
-    ],
-  },
-  {
-    title: 'Penjualan',
-    people: [
-      { name: 'Hendra S', role: 'RGM brand' },
-      { name: 'Robby A', role: 'RGM brand' },
-      { name: 'Andi W', role: 'RGM brand' },
-      { name: 'Toyo', role: 'RGM brand' },
-      { name: 'Rio M', role: 'RGM brand' },
-      { name: 'Kevin', role: 'E-commerce' },
-    ],
-  },
-  { title: 'Keuangan', people: [{ name: 'Thia A', role: 'Finance & tax' }] },
-  { title: 'SDM', people: [{ name: 'Arleni', role: 'HCM' }] },
 ]
 
 export const REGIONS = ['Jawa', 'Sumatra', 'Sulawesi']

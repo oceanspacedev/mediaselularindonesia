@@ -7,7 +7,6 @@ import Header from './components/Header'
 import Hero from './components/Hero'
 import About from './components/About'
 import VisionMission from './components/VisionMission'
-import Team from './components/Team'
 import Depots from './components/Depots'
 import Brands from './components/Brands'
 import Dealer from './components/Dealer'
@@ -50,7 +49,6 @@ function App() {
         <Hero />
         <About />
         <VisionMission />
-        <Team />
         <Depots />
         <Brands />
         <Dealer />

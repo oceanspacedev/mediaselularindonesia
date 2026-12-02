@@ -38,14 +38,14 @@ export default function Depots() {
   )
 
   return (
-    <section id="depo" className="bg-mist py-24 lg:py-32">
+    <section id="depo" className="py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionTitle>
             Gudang <Em>Cabang</Em>
           </SectionTitle>
 
-          <div role="group" aria-label="Filter wilayah" className="flex w-full gap-1 rounded-[10px] bg-white p-1 sm:w-auto sm:self-start lg:self-auto">
+          <div role="group" aria-label="Filter wilayah" className="flex w-full gap-1 rounded-[10px] bg-mist p-1 sm:w-auto sm:self-start lg:self-auto">
             {FILTERS.map((f) => {
               const count = f === 'Semua' ? DEPOTS.length : DEPOTS.filter((d) => d.region === f).length
               const on = filter === f
@@ -56,7 +56,7 @@ export default function Depots() {
                   aria-pressed={on}
                   onClick={() => setFilter(f)}
                   className={`flex h-10 flex-1 items-center justify-center gap-1.5 rounded-[6px] px-2 text-sm transition-colors duration-150 sm:h-9 sm:flex-none sm:px-3 ${
-                    on ? 'bg-ink text-white' : 'text-ink-2 hover:bg-mist hover:text-ink'
+                    on ? 'bg-ink text-white' : 'text-ink-2 hover:bg-white hover:text-ink'
                   }`}
                 >
                   {f}
