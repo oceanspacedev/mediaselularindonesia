@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Design system dari Company Profile MSI 2026:
+   ink #2A2E3A, panel #F4F4F4, oranye accent6 #F79646 dan turunannya. */
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-night: #171a22;
+  --color-ink: #2a2e3a;
+  --color-ink-2: #555a67;
+  --color-ink-3: #6b7080;
+  --color-mist: #f4f4f4;
+  --color-orange: #f79646;
+  --color-orange-strong: #e46c0a;
+  --color-orange-ink: #c55a11;
+  --color-orange-press: #a94c0d;
+  --color-peach: #fde3cf;
+
+  --ease-msi: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 4rem;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-orange-ink);
+    outline-offset: 2px;
+  }
+}
