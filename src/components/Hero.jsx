@@ -1,6 +1,5 @@
 import { ArrowRight } from 'lucide-react'
 import NetworkMap from './NetworkMap'
-import { Diamond } from './ui'
 import { FACTS } from '../data'
 
 const btn =
@@ -19,16 +18,10 @@ export default function Hero() {
 
       <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-end px-6 pt-32 pb-10 lg:px-8 lg:pb-12">
         <div className="max-w-[44rem]">
-          <p className="hero-reveal flex items-center gap-3 text-sm text-white/70">
-            <Diamond className="size-2 bg-orange" />
-            PT Media Selular Indonesia
-          </p>
+          <p className="hero-reveal text-sm font-medium text-white/70">PT Media Selular Indonesia</p>
           <h1 className="hero-reveal mt-6 text-[44px] leading-[1.02] font-semibold tracking-[-0.035em] sm:text-[64px] xl:text-[72px]">
             Distribusi smartphone dari Cirebon untuk <span className="text-orange">seluruh Indonesia</span>
           </h1>
-          <p className="hero-reveal mt-6 max-w-xl text-lg leading-[1.6] text-white/70">
-            Mitra distribusi bagi brand smartphone dan dealer di Jawa, Sumatra, dan Sulawesi
-          </p>
           <div className="hero-reveal mt-10 flex flex-wrap gap-3">
             <a href="#dealer" className={`${btn} bg-orange text-ink hover:bg-[#f9a865]`}>
               Jadi mitra dealer

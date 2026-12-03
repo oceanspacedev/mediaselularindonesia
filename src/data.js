@@ -1,10 +1,10 @@
-// Semua isi diambil dari Company Profile PT Media Selular Indonesia 2026, dipersingkat untuk web.
+﻿// Semua isi diambil dari Company Profile PT Media Selular Indonesia 2026, dipersingkat untuk web.
 import tecno from './assets/brands/tecno.png'
 import itel from './assets/brands/itel.png'
 import motopad from './assets/brands/motopad.png'
 import realme from './assets/brands/realme.png'
 import motorola from './assets/brands/motorola.png'
-import villaon from './assets/brands/villaon.jpg'
+import villaon from './assets/brands/villaon.png'
 
 export const NAV = [
   ['Tentang', '#tentang'],
@@ -21,15 +21,22 @@ export const FACTS = [
   ['2000+', 'Outlet dan dealer'],
 ]
 
+// Apa yang kami kerjakan, diringkas dari slide About the Company.
+export const WORK = [
+  ['Distribusi', 'Smartphone ke seluruh Indonesia'],
+  ['Jaringan gudang', 'Stok dekat dengan outlet'],
+  ['Pendampingan dealer', 'Produk tepat untuk mitra'],
+]
+
 export const VISION =
   'Menjadi perusahaan distribusi terpercaya yang menumbuhkan brand dan pelanggan dengan integritas, keunggulan, dan keberlanjutan.'
 
 export const MISSION = [
-  { title: 'Transparan', text: 'Adil dan bertanggung jawab ke pelanggan, prinsipal, dan mitra' },
-  { title: 'Disiplin', text: 'Eksekusi rapi, data akurat, standar kerja konsisten' },
-  { title: 'Jangka panjang', text: 'Hubungan erat dengan pelanggan, tempat kerja yang aman' },
-  { title: 'Tumbuh bertahap', text: 'Area distribusi dan kemampuan tim terus diperluas' },
-  { title: 'Tuntas', text: 'Setiap komitmen selesai tepat waktu' },
+  { title: 'Transparan', text: 'Adil ke semua mitra' },
+  { title: 'Disiplin', text: 'Eksekusi rapi, data akurat' },
+  { title: 'Jangka panjang', text: 'Hubungan yang erat' },
+  { title: 'Tumbuh bertahap', text: 'Area dan tim terus berkembang' },
+  { title: 'Tuntas', text: 'Komitmen selesai tepat waktu' },
 ]
 
 export const REGIONS = ['Jawa', 'Sumatra', 'Sulawesi']

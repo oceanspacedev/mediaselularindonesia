@@ -1,6 +1,7 @@
 import { useMemo, useRef } from 'react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
+import land from '../assets/geo/land.json'
 import { CITIES, DEPOTS } from '../data'
 
 // Peta jaringan depo sebagai latar hero gelap.
@@ -68,6 +69,12 @@ export default function NetworkMap({ className = '' }) {
 
   return (
     <svg ref={root} viewBox="-16 -8 652 300" className={className} aria-hidden="true">
+      {/* Daratan (Natural Earth). Path dalam derajat, x = bujur, y = -lintang; diselaraskan ke proyeksi di atas. */}
+      <g transform="translate(-1920 100) scale(20)">
+        <path d={land.near} fill="#fff" fillOpacity="0.025" />
+        <path d={land.indonesia} fill="#fff" fillOpacity="0.07" stroke="#fff" strokeOpacity="0.14" strokeWidth="0.03" />
+      </g>
+
       {/* Graticule: bujur dan khatulistiwa */}
       <g fill="none" stroke="#fff" strokeOpacity="0.06" strokeWidth="0.6">
         {LONS.map((lon) => (

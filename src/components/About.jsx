@@ -1,35 +1,35 @@
-import logo from '../assets/msis-logo.png'
-import { Em, SectionTitle } from './ui'
+﻿import warehouse from '../assets/photos/warehouse.webp'
+import { WORK } from '../data'
 
 export default function About() {
   return (
     <section id="tentang" className="py-24 lg:py-32">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
-        <div className="lg:col-span-7">
-          <SectionTitle>
-            Tentang <Em>Perusahaan</Em>
-          </SectionTitle>
-          <p className="mt-8 max-w-xl text-xl leading-[1.6] text-ink">
-            Kami hadir untuk memudahkan distribusi smartphone ke semua kota dan provinsi di Indonesia.
-          </p>
-          <p className="mt-4 max-w-xl text-[17px] leading-[1.7] text-ink-2">
-            Bekerja sama dengan berbagai brand, kami terus memperluas area distribusi agar outlet dan dealer makin mudah
-            mendapatkan produk.
-          </p>
-        </div>
-
-        <dl className="rounded-[20px] bg-mist p-8 sm:p-10 lg:col-span-5">
-          <img src={logo} alt="Logo PT Media Selular Indonesia" width="64" height="64" className="size-16" />
-          <div className="mt-10 flex flex-col-reverse border-t border-ink/10 pt-6">
-            <dt className="mt-1 text-[15px] text-ink-2">Jl. Petratean, Pekalipan</dt>
-            <dd className="text-[28px] leading-tight font-semibold tracking-[-0.02em] text-ink">Cirebon, Jawa Barat</dd>
-          </div>
-          <div className="mt-6 flex flex-col-reverse border-t border-ink/10 pt-6">
-            <dt className="mt-1 text-[15px] text-ink-2">Tanggal berdiri</dt>
-            <dd className="text-[28px] leading-tight font-semibold tracking-[-0.02em] text-ink tabular-nums">28 Maret 2013</dd>
-          </div>
-        </dl>
+      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+        <p className="text-sm font-medium text-ink-2">Tentang MSI</p>
+        <h2 className="mt-6 max-w-4xl text-[32px] leading-[1.2] font-semibold tracking-[-0.02em] text-ink sm:text-[44px]">
+          Produk yang tepat, sampai ke outlet di kota mana pun.
+        </h2>
       </div>
+
+      <div className="mx-auto mt-14 max-w-7xl px-6 lg:mt-20 lg:px-8">
+        <img
+          src={warehouse}
+          alt="Rak gudang berisi karton produk di atas palet"
+          width="1448"
+          height="1086"
+          loading="lazy"
+          className="aspect-[16/9] w-full rounded-[20px] object-cover lg:aspect-[21/9]"
+        />
+      </div>
+
+      <dl className="mx-auto mt-12 grid max-w-7xl gap-x-10 gap-y-8 px-6 sm:grid-cols-3 lg:mt-16 lg:px-8">
+        {WORK.map(([title, text]) => (
+          <div key={title} className="border-t border-ink/12 pt-5">
+            <dt className="text-lg font-semibold text-ink">{title}</dt>
+            <dd className="mt-2 max-w-xs text-[15px] leading-[1.6] text-ink-2">{text}</dd>
+          </div>
+        ))}
+      </dl>
     </section>
   )
 }
